@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación GMFCS-ER</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Clasificación de la Función Motora Gruesa</h1>
+            <h2>GMFCS-ER (Expanded & Revised)</h2>
+        </header>
+
+        <main>
+            <div class="age-selection">
+                <h3>Selecciona el grupo de edad:</h3>
+                <div class="age-buttons">
+                    <button onclick="selectAge('0-2')" class="age-btn">Antes del 2º cumpleaños</button>
+                    <button onclick="selectAge('2-4')" class="age-btn">2º a 4º cumpleaños</button>
+                    <button onclick="selectAge('4-6')" class="age-btn">4º a 6º cumpleaños</button>
+                    <button onclick="selectAge('6-12')" class="age-btn">6º a 12º cumpleaños</button>
+                    <button onclick="selectAge('12-18')" class="age-btn">12º a 18º cumpleaños</button>
+                </div>
+            </div>
+
+            <div id="questionnaire" class="questionnaire" style="display: none;">
+                <form id="gmfcsForm">
+                    <div id="questions"></div>
+                    <button type="submit" class="submit-btn">Calcular Nivel GMFCS</button>
+                </form>
+            </div>
+
+            <div id="results" class="results" style="display: none;">
+                <h3>Resultado de la Evaluación</h3>
+                <div id="resultContent"></div>
+                <button onclick="restart()" class="restart-btn">Nueva Evaluación</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Basado en GMFCS-ER © CanChild Centre for Childhood Disability Research, McMaster University</p>
+        </footer>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
